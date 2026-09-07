@@ -4,10 +4,10 @@ Setting up the windows VM was pretty simple.
 To change the name you would first go to search and type name --> click on view computer name --> Change name --> save
 To then add an user I right clicked windows logo --> Comptuer management --> users --> add users --> groups --> add user administrator to group
 
-Setting up the network was abit more tricky where missing the first class I didn't know the ip assignments were meant for pfsense and not the computer. I also messed up which led me to not getting interet so I reset the computer
+Setting up the network was abit more tricky where missing the first class I didn't know the ip assignments were meant for pfsense and not the computer. I also messed up which led me to not getting internet so I reset the computer
 <img width="261" height="293" alt="horizon-client_u6LtR5ezwF" src="https://github.com/user-attachments/assets/261e75bd-5f4f-44b1-aeb7-42a447673b6c" />
 
-I eventually figured out the correct IP address to assign 
+I eventually figured out the correct IP address to assign and the picture below is the network configuration
 
 <img width="772" height="898" alt="Screenshot 2026-09-07 145135" src="https://github.com/user-attachments/assets/0b6d14a6-11f1-493c-89aa-90644b7b2d03" />
 
