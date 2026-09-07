@@ -13,8 +13,12 @@ I eventually figured out the correct IP address to assign and the picture below 
 
 
 
+
+
 # Setting up pf sense
 
 For the most part everything went fine. I first didn't have the vms and had to email champ support, after emailing champ support I didn't have an LAN which then took another day for me to make it.
 
-The only tricky part was assign the WAN address because when I first tried I did it with an WAN that wasn't assigned to anyone and that didn't work, I think tried with the computers which also didn't work. Finally I caved with trying different solutions nad used someone else WAN which finally let me ping champlain and also let my windows computer connect.
+The only tricky part was assign the WAN address because when I first tried I did it with an WAN that wasn't assigned to anyone and that didn't work, I think tried with the computers which also didn't work. Finally I caved with trying different solutions and used someone else WAN which finally let me ping Champlain and also let my windows computer connect.
+
+I have both LAN configurations configured, one for my windows machine and another to the classes LAN with each having respective mac addresses 
